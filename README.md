@@ -1,11 +1,69 @@
 # Cabinet Dentaire El Nour — demo clinic website
 
-A bilingual (French / Arabic, full RTL) website for a **fictional** dental clinic in Algiers.
-It is a sales demo: the whole site is driven by one config file, so it can be rebranded
-for a new clinic in about an hour.
+A premium, bilingual (French / Arabic) website for **Cabinet Dentaire El Nour**, a **fictional**
+dental clinic in Hydra, Algiers. It is not a real clinic: it is a **sales demo** built to show what
+a modern clinic website can be, and to sell that website to real clinics and agencies.
 
 **Stack:** Next.js 16 (App Router, static generation) · TypeScript · Tailwind CSS 4 ·
 next-intl · lucide-react · GSAP (ScrollTrigger, ScrollSmoother, SplitText). No UI kit, no tracking.
+
+---
+
+## What this project is
+
+### Who it is for
+- **Private clinic owners in Algeria** (dentists, aesthetic clinics, physios). They see it on their
+  phone, often in a 30-second look, and should think *"I want this for my clinic."*
+- **French-speaking web and marketing agencies** (France, Belgium, Switzerland, Quebec) that build
+  clinic sites. They judge the design, speed, code quality and how fast it can be rebranded, and should
+  think *"This developer can deliver clinic sites under our brand."*
+
+### The problems it solves for a clinic
+- **Endless repeated WhatsApp questions** → clear treatment pages, indicative prices and a full FAQ.
+- **Chaotic phone bookings** → an appointment form that sends a clean, pre-filled WhatsApp message.
+- **Patients who can't find the clinic** → contact page, click-to-load map, live *"Ouvert maintenant / Fermé"* badge.
+- **Diaspora patients who can't book from abroad** → a dedicated page and an "I live abroad" mode
+  in the form (country, arrival and departure dates).
+- **Phone-first visitors** → a sticky bottom bar on phones: **Appeler · WhatsApp · Rendez-vous**.
+
+### What's inside
+| Page | URL (`/fr/…` and `/ar/…`) |
+|---|---|
+| Home (hero, trust figures, treatments, why us, team, diaspora, before/after, reviews, FAQ, location, call to action) | `/` |
+| Treatments overview + 6 detail pages (implants, orthodontics, veneers, whitening, fillings, children) | `/soins`, `/soins/[slug]` |
+| Team | `/equipe` |
+| Patients living abroad | `/patients-etranger` |
+| Before / after gallery (drag-to-compare sliders) | `/avant-apres` |
+| Indicative prices (can be switched off) | `/tarifs` |
+| FAQ | `/faq` |
+| Appointment request | `/rendez-vous` |
+| Contact, map and hours | `/contact` |
+| Legal notice, privacy policy | `/mentions-legales`, `/confidentialite` |
+
+- **Bilingual:** French (default, `/` redirects to `/fr`) and Arabic with a full right-to-left layout.
+  All copy lives in `messages/fr.json` and `messages/ar.json`.
+- **One config file** (`src/config/clinic.ts`) drives the name, colors, contact details, hours, doctors,
+  treatments, prices, booking mode and feature flags, so the site can be **rebranded for another
+  clinic in about an hour** (guide below).
+- **Three booking modes**, switchable live in front of a client: WhatsApp (Algeria), Doctolib (France)
+  or a form posting to an API route.
+- **SEO ready:** unique titles and descriptions per page and language, hreflang, sitemap, robots,
+  Open Graph, and structured data (`Dentist` / `MedicalClinic`, `Physician`, `FAQPage`).
+- **Accessible and fast:** labelled form fields, announced errors, keyboard navigation, every page
+  statically pre-rendered.
+
+### The animation experience
+The site is built to feel like an award-style website, not a template:
+- a **preloader** on every page load (counter, logo and name, then a five-column curtain lift);
+- **page transitions** between pages: the page sinks and dims as the curtain rises, a spinning sun
+  holds while the next page loads, then the new page rises into place;
+- **smooth scrolling** on desktop, an auto-hiding header and a scroll progress bar;
+- headings that **rise line by line**, subtitles that **light up word by word**, figures that
+  **count up**, images that **wipe in** or drift in **parallax**;
+- a **pinned horizontal treatments rail** (desktop), a **giant scrolling marquee** that reacts to scroll
+  speed, sections that **expand to full width**;
+- **desktop details:** magnetic buttons, 3D card tilt, a cursor follower and a hero that shifts with the mouse;
+- the before/after slider **demonstrates itself** once, then hands over to the visitor.
 
 ---
 
@@ -16,7 +74,7 @@ npm install
 npm run dev        # http://localhost:3000  ("/" redirects to /fr)
 npm run build      # production build (every page is pre-rendered)
 npm start
-npm test           # opening-hours, WhatsApp message and form validation tests
+npm test           # opening hours, WhatsApp message, form validation and count-up tests
 npm run lint
 npm run format
 ```
@@ -51,13 +109,19 @@ from them (`src/app/globals.css`), so a rebrand needs no CSS edits. The favicon 
 the same colors.
 
 ### Motion (GSAP)
-All animation lives in `src/components/motion/Motion.tsx`; pages only carry data attributes
-(`data-intro`, `data-split`, `data-reveal`, `data-stagger`, `data-clip`, `data-parallax`,
-`data-count`, `data-hscroll`, `data-marquee`, `data-expand`, `data-magnetic`; the list is documented
-at the top of that file). Preloader on every page load, page-transition curtain, smooth scroll on desktop (mouse/trackpad
-only), pinned horizontal treatments on the home page (desktop), line-by-line heading reveals
-(lines only, never letters, so Arabic stays joined). It runs for every visitor, including those
-with the OS *reduce motion* setting on (a deliberate choice).
+All animation lives in `src/components/motion/Motion.tsx`; pages stay server components and only carry
+data attributes (`data-intro`, `data-split`, `data-words`, `data-reveal`, `data-stagger`, `data-clip`,
+`data-parallax`, `data-count`, `data-hscroll`, `data-marquee`, `data-expand`, `data-magnetic`,
+`data-tilt`, `data-depth`, `data-pop-group`; each one is documented at the top of that file).
+
+- Text is split by **lines or words, never letters**, so Arabic letters stay joined.
+- Internal link clicks are intercepted for the page transition: the curtain covers the page, every
+  GSAP DOM change is undone underneath it, then Next.js navigates. A language switch does a full
+  reload with its own preloader.
+- Smooth scroll, the cursor, tilt and magnetic buttons run only with a mouse or trackpad; phones keep
+  native scrolling. The pinned rail runs from 1024 px wide.
+- The animations run for every visitor, including those with the OS *reduce motion* setting on
+  (a deliberate choice).
 
 ### Booking providers (switch live in `clinic.ts`)
 
@@ -139,7 +203,9 @@ copy are data, so an aesthetic or physio clinic needs no new components: replace
 - No patient data is stored. The API stub logs no name, phone or message.
 
 ## Quality checks done
-- Lighthouse mobile (local production build): Accessibility, Best Practices and SEO at 100 and
-  Performance 91–99 on home, a treatment page and `/rendez-vous`, in both FR and AR. CLS is 0.
-  Simulated LCP is 2.2–3.5 s; most of it is the Next.js/React runtime (~116 KB compressed JS).
-- Every sitemap page (34) crawled: no broken internal links, one `h1` per page, no placeholder text.
+- Lighthouse mobile (local production build, with the GSAP animations): Performance 93–97 and
+  Accessibility, Best Practices and SEO at 100 on home, a treatment page and `/rendez-vous`. CLS is 0,
+  simulated LCP 2.6–3.2 s. Lighthouse runs a headless browser, so these scores may not include the
+  preloader time a first-time visitor sees.
+- Every sitemap page (34) crawled before the animation work: no broken internal links, one `h1` per
+  page, no placeholder text.
