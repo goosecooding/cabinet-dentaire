@@ -1,0 +1,884 @@
+{
+  "meta": {
+    "home": {
+      "title": "Dentiste à Hydra, Alger · Soins modernes et en douceur",
+      "description": "Cabinet dentaire à Hydra (Alger) : implants, orthodontie, facettes, blanchiment, soins des enfants. Devis clair, rendez-vous rapide sur WhatsApp, patients de la diaspora bienvenus."
+    },
+    "treatments": {
+      "title": "Nos soins dentaires",
+      "description": "Implants, aligneurs invisibles, facettes, blanchiment, soins conservateurs et dentisterie pédiatrique à Hydra, Alger. Découvrez le déroulé et les tarifs indicatifs."
+    },
+    "team": {
+      "title": "Notre équipe de dentistes",
+      "description": "Rencontrez les trois praticiens du cabinet : dentisterie générale, orthodontie et implantologie. Des soins expliqués, en français, en arabe et en anglais."
+    },
+    "diaspora": {
+      "title": "Patients vivant à l’étranger · Préparez vos soins à Alger",
+      "description": "Vous vivez en France ou ailleurs ? Envoyez vos radios sur WhatsApp, recevez un plan de traitement et un devis, et réservez des soins adaptés à vos dates de séjour."
+    },
+    "beforeAfter": {
+      "title": "Avant / après · Galerie de démonstration",
+      "description": "Comparez des exemples illustratifs de blanchiment, de facettes et d’aligneurs. Simulations réalisées à partir de photos libres de droits."
+    },
+    "prices": {
+      "title": "Tarifs indicatifs des soins dentaires",
+      "description": "Fourchettes de prix indicatives en dinars pour les implants, l’orthodontie, les facettes, le blanchiment et les soins courants. Devis définitif après consultation."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "description": "Prix, paiement, douleur, urgences, enfants, rendez-vous : les réponses aux questions que nos patients nous posent le plus souvent."
+    },
+    "booking": {
+      "title": "Prendre rendez-vous",
+      "description": "Demandez un rendez-vous en une minute : le formulaire prépare votre message WhatsApp, le cabinet vous confirme le créneau."
+    },
+    "contact": {
+      "title": "Contact, accès et horaires",
+      "description": "Adresse, téléphone, WhatsApp et horaires d’ouverture du cabinet dentaire à Hydra, Alger. Ouvert du samedi au jeudi, de 9 h à 18 h."
+    },
+    "legal": {
+      "title": "Mentions légales",
+      "description": "Mentions légales du site de démonstration du Cabinet Dentaire El Nour, clinique fictive."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Aucune donnée de formulaire n’est stockée : vos demandes partent directement sur WhatsApp. Pas de cookies de suivi."
+    },
+    "notFound": {
+      "title": "Page introuvable",
+      "description": "Cette page n’existe pas."
+    }
+  },
+  "common": {
+    "bookCta": "Prendre rendez-vous",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp",
+    "appointment": "Rendez-vous",
+    "learnMore": "En savoir plus",
+    "from": "à partir de",
+    "currency": "DA",
+    "range": "de {from} à {to} DA",
+    "priceNote": "Prix indicatifs. Le tarif définitif vous est communiqué après la consultation et l’examen clinique.",
+    "openNow": "Ouvert maintenant",
+    "closedNow": "Fermé actuellement",
+    "closed": "Fermé",
+    "skipToContent": "Aller au contenu",
+    "demoImages": "Images de démonstration",
+    "menu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchLanguage": "Version arabe",
+    "switchLanguageShort": "ع",
+    "mainNav": "Navigation principale",
+    "quickActions": "Actions rapides",
+    "home": "Accueil",
+    "breadcrumb": "Fil d’Ariane"
+  },
+  "nav": {
+    "treatments": "Soins",
+    "team": "Équipe",
+    "diaspora": "Patients à l’étranger",
+    "beforeAfter": "Avant / après",
+    "prices": "Tarifs",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "booking": "Rendez-vous",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Cabinet dentaire à Hydra, Alger",
+      "title": "Des soins dentaires modernes, dans le calme et la douceur",
+      "subtitle": "Une équipe attentive, des explications claires et un devis écrit avant chaque traitement. Rendez-vous rapide, même si vous vivez à l’étranger.",
+      "imageAlt": "Salle de soins lumineuse et moderne du cabinet",
+      "badge": "Ouvert du samedi au jeudi, 9 h – 18 h"
+    },
+    "trust": {
+      "label": "Le cabinet en chiffres",
+      "items": [
+        {
+          "value": "12 ans",
+          "label": "d’expérience"
+        },
+        {
+          "value": "8 000+",
+          "label": "patients accompagnés"
+        },
+        {
+          "value": "4,9/5",
+          "label": "note Google"
+        },
+        {
+          "value": "FR · AR · EN",
+          "label": "et tamazight"
+        }
+      ],
+      "note": "Chiffres fictifs · site de démonstration"
+    },
+    "treatments": {
+      "title": "Nos soins",
+      "subtitle": "Du contrôle de routine à la réhabilitation complète, chaque traitement commence par un diagnostic précis et un devis clair.",
+      "seeAll": "Voir tous les soins"
+    },
+    "why": {
+      "title": "Pourquoi nos patients nous font confiance",
+      "items": [
+        {
+          "title": "Des soins tout en douceur",
+          "text": "Anesthésie adaptée, gestes expliqués, pauses dès que vous en avez besoin. Nous prenons le temps, surtout si vous appréhendez."
+        },
+        {
+          "title": "Un équipement moderne",
+          "text": "Radiographie numérique à faible dose, empreintes 3D sans pâte et stérilisation tracée selon les normes en vigueur."
+        },
+        {
+          "title": "Des tarifs transparents",
+          "text": "Un devis écrit et détaillé avant tout traitement. Pas de surprise, et un paiement échelonné pour les soins longs."
+        },
+        {
+          "title": "Des rendez-vous rapides",
+          "text": "Une demande sur WhatsApp, une réponse dans la journée ouvrée. Les urgences sont reçues le jour même selon les disponibilités."
+        }
+      ]
+    },
+    "team": {
+      "title": "Une équipe à votre écoute",
+      "subtitle": "Trois praticiens complémentaires, qui étudient ensemble les cas complexes.",
+      "cta": "Découvrir l’équipe"
+    },
+    "diaspora": {
+      "eyebrow": "Patients de la diaspora",
+      "title": "Vous vivez à l’étranger ?",
+      "text": "Préparez vos soins avant votre arrivée : envoyez vos radios sur WhatsApp, recevez un plan de traitement et un devis, puis réservez des créneaux qui correspondent à vos dates de séjour.",
+      "points": [
+        "Devis avant le voyage",
+        "Créneaux adaptés à votre séjour",
+        "Suivi à distance après votre retour"
+      ],
+      "cta": "Comment ça marche",
+      "imageAlt": "Dentiste examinant des radiographies dentaires sur un écran"
+    },
+    "beforeAfter": {
+      "title": "Avant / après",
+      "subtitle": "Faites glisser la poignée pour comparer.",
+      "cta": "Voir la galerie"
+    },
+    "testimonials": {
+      "title": "Ce que disent nos patients"
+    },
+    "faq": {
+      "title": "Les questions qu’on nous pose le plus",
+      "cta": "Toutes les questions"
+    },
+    "location": {
+      "title": "Nous trouver",
+      "subtitle": "Au cœur de Hydra, à quelques minutes du centre d’Alger."
+    },
+    "cta": {
+      "title": "Prenez rendez-vous en 1 minute",
+      "text": "Remplissez le formulaire : votre demande s’ouvre directement dans WhatsApp, et le cabinet vous confirme le créneau dans la journée ouvrée."
+    }
+  },
+  "location": {
+    "address": "Adresse",
+    "hours": "Horaires d’ouverture",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "showMap": "Afficher la carte",
+    "mapNote": "La carte Google Maps n’est chargée qu’après votre clic.",
+    "mapTitle": "Carte de l’emplacement du cabinet",
+    "directions": "Itinéraire"
+  },
+  "testimonials": {
+    "label": "Exemples d’avis",
+    "disclaimer": "Avis rédigés pour la démonstration, ce ne sont pas de vrais patients.",
+    "items": [
+      {
+        "name": "Samira B.",
+        "meta": "Alger · Soins conservateurs",
+        "text": "J’avais peur du dentiste depuis l’enfance. Le Dr Benali m’a expliqué chaque geste avant de le faire, et le soin s’est très bien passé. J’y retourne maintenant sans appréhension."
+      },
+      {
+        "name": "Yacine M.",
+        "meta": "Lyon · Implant dentaire",
+        "text": "J’ai envoyé ma radio sur WhatsApp en juin et reçu mon devis le lendemain. L’implant a été posé pendant mes vacances d’été, la couronne lors de mon séjour suivant. Tout était planifié à l’avance."
+      },
+      {
+        "name": "Nadia K.",
+        "meta": "Hydra · Dentisterie pédiatrique",
+        "text": "Ma fille de 7 ans est ravie d’y aller ! L’équipe est patiente et l’accueil chaleureux. Les tarifs sont annoncés avant les soins, c’est très appréciable."
+      }
+    ]
+  },
+  "treatments": {
+    "title": "Nos soins dentaires",
+    "intro": "Chaque traitement commence par une consultation : examen, radiographie si besoin, explications et devis écrit. Vous décidez ensuite, sans pression.",
+    "labels": {
+      "forWho": "Pour qui ?",
+      "howItWorks": "Comment ça se passe",
+      "visits": "Nombre de rendez-vous",
+      "duration": "Durée du traitement",
+      "price": "Tarif indicatif",
+      "faq": "Questions sur ce soin",
+      "ctaTitle": "Un projet, une question ?",
+      "ctaText": "Demandez un rendez-vous de consultation : le soin est déjà présélectionné dans le formulaire.",
+      "otherTreatments": "Autres soins"
+    },
+    "items": {
+      "implants-dentaires": {
+        "name": "Implants dentaires",
+        "short": "Remplacer une dent manquante de façon fixe et durable.",
+        "metaDescription": "Implant dentaire à Alger : remplacement fixe d’une ou plusieurs dents. Étapes, durée, nombre de séances et tarif indicatif. Planification possible pour la diaspora.",
+        "intro": "Un implant remplace la racine d’une dent manquante. Une fois cicatrisé, il porte une couronne fixe qui se comporte comme une dent naturelle : vous mâchez et souriez sans y penser.",
+        "imageAlt": "Maquette d’un implant dentaire entre deux dents",
+        "forWho": [
+          "Vous avez perdu une ou plusieurs dents",
+          "Votre bridge ou votre appareil amovible vous gêne",
+          "Vous voulez éviter de limer les dents voisines",
+          "Votre os est suffisant, ou peut être reconstruit"
+        ],
+        "steps": [
+          {
+            "title": "Bilan et scanner 3D",
+            "text": "Nous évaluons le volume osseux et votre santé générale, puis vous remettons un plan de traitement et un devis détaillé."
+          },
+          {
+            "title": "Pose de l’implant",
+            "text": "Intervention sous anesthésie locale, d’environ une heure pour un implant. Les suites sont généralement légères et bien contrôlées par les antalgiques prescrits."
+          },
+          {
+            "title": "Cicatrisation",
+            "text": "L’implant s’intègre à l’os pendant 3 à 6 mois. Une dent provisoire peut être prévue pour l’esthétique."
+          },
+          {
+            "title": "Pose de la couronne",
+            "text": "Empreinte numérique, puis pose de la couronne définitive, ajustée à votre morsure et à la teinte de vos dents."
+          }
+        ],
+        "visits": "3 à 4 rendez-vous",
+        "duration": "3 à 6 mois, cicatrisation comprise",
+        "priceUnit": "par implant, couronne comprise",
+        "faq": [
+          {
+            "q": "La pose d’un implant est-elle douloureuse ?",
+            "a": "L’intervention se fait sous anesthésie locale. Après, une gêne ou un gonflement modéré est fréquent pendant quelques jours ; nous vous prescrivons ce qu’il faut et restons joignables."
+          },
+          {
+            "q": "Combien de temps dure un implant ?",
+            "a": "Avec une bonne hygiène et un contrôle annuel, un implant peut durer de nombreuses années. Le tabac et le diabète non équilibré augmentent le risque d’échec : nous en parlons lors du bilan."
+          },
+          {
+            "q": "Puis-je faire mon implant pendant mes vacances en Algérie ?",
+            "a": "Oui, en deux séjours : la pose lors du premier, la couronne lors du suivant, 3 à 6 mois plus tard. Nous planifions les dates avec vous à l’avance."
+          }
+        ]
+      },
+      "orthodontie-aligneurs": {
+        "name": "Orthodontie & aligneurs invisibles",
+        "short": "Aligner vos dents avec des gouttières discrètes ou un appareil.",
+        "metaDescription": "Orthodontie à Alger pour adultes et enfants : aligneurs invisibles et appareils fixes. Déroulé, durée, suivi et tarif indicatif.",
+        "intro": "Des dents bien alignées sont plus faciles à nettoyer et donnent un sourire plus harmonieux. Selon votre cas, nous proposons des aligneurs transparents amovibles ou un appareil fixe classique.",
+        "imageAlt": "Personne mettant en place un aligneur dentaire transparent",
+        "forWho": [
+          "Adultes gênés par des dents mal alignées",
+          "Adolescents et enfants, dès le premier bilan vers 7 ans",
+          "Patients qui veulent un traitement discret",
+          "Récidive après un ancien traitement orthodontique"
+        ],
+        "steps": [
+          {
+            "title": "Bilan orthodontique",
+            "text": "Photos, radiographies et empreinte 3D. Le Dr Haddad vous explique les options possibles, leur durée et leur coût."
+          },
+          {
+            "title": "Simulation du résultat",
+            "text": "Pour les aligneurs, vous visualisez le déplacement prévu des dents avant de vous engager."
+          },
+          {
+            "title": "Pose et suivi",
+            "text": "Remise des aligneurs ou pose de l’appareil, puis contrôles toutes les 6 à 10 semaines."
+          },
+          {
+            "title": "Contention",
+            "text": "Un fil discret ou une gouttière de nuit maintient le résultat dans le temps."
+          }
+        ],
+        "visits": "Un contrôle toutes les 6 à 10 semaines",
+        "duration": "6 à 24 mois selon le cas",
+        "priceUnit": "pour un traitement complet",
+        "faq": [
+          {
+            "q": "Les aligneurs sont-ils vraiment invisibles ?",
+            "a": "Ils sont transparents et très discrets à la distance d’une conversation. Ils doivent être portés environ 22 heures par jour pour être efficaces."
+          },
+          {
+            "q": "Est-ce qu’on peut commencer à l’âge adulte ?",
+            "a": "Oui, il n’y a pas d’âge limite tant que les gencives et l’os sont en bonne santé."
+          },
+          {
+            "q": "Je vis à l’étranger, puis-je être suivi(e) ?",
+            "a": "Avec les aligneurs, une partie du suivi peut se faire à distance par photos, avec des contrôles au cabinet lors de vos séjours. Nous vérifions d’abord que votre cas s’y prête."
+          }
+        ]
+      },
+      "facettes-dentaires": {
+        "name": "Facettes dentaires",
+        "short": "Corriger la forme et la teinte de vos dents de devant.",
+        "metaDescription": "Facettes dentaires en céramique ou composite à Alger : pour qui, déroulé en deux séances, durée et tarif indicatif par dent.",
+        "intro": "Les facettes sont de fines pellicules collées sur la face visible des dents. Elles corrigent une teinte, une forme ou de petits espaces, avec une préparation la plus légère possible.",
+        "imageAlt": "Dentiste examinant le sourire d’un patient avec un miroir",
+        "forWho": [
+          "Dents tachées qui ne répondent pas au blanchiment",
+          "Dents abîmées, usées ou légèrement ébréchées",
+          "Petits espaces entre les dents de devant",
+          "Forme ou longueur de dents à harmoniser"
+        ],
+        "steps": [
+          {
+            "title": "Consultation esthétique",
+            "text": "Analyse du sourire, photos et choix ensemble de la forme et de la teinte. Un essai en bouche peut être réalisé."
+          },
+          {
+            "title": "Préparation et empreinte",
+            "text": "Préparation minimale de l’émail, empreinte numérique et pose de facettes provisoires."
+          },
+          {
+            "title": "Collage",
+            "text": "7 à 10 jours plus tard, les facettes définitives sont essayées, validées avec vous, puis collées."
+          }
+        ],
+        "visits": "2 à 3 rendez-vous",
+        "duration": "1 à 2 semaines",
+        "priceUnit": "par dent",
+        "faq": [
+          {
+            "q": "Faut-il limer les dents ?",
+            "a": "La préparation est le plus souvent très légère et limitée à l’émail. Dans certains cas, des facettes en composite peuvent être posées sans préparation."
+          },
+          {
+            "q": "Combien de temps durent les facettes ?",
+            "a": "Les facettes en céramique sont très durables si elles sont bien entretenues. Il faut éviter de mordre dans des objets durs et porter une gouttière si vous serrez les dents la nuit."
+          },
+          {
+            "q": "Peut-on les poser en un seul séjour ?",
+            "a": "Oui, si vous restez au moins deux semaines. Nous organisons les deux séances au début et à la fin de votre séjour."
+          }
+        ]
+      },
+      "blanchiment": {
+        "name": "Blanchiment",
+        "short": "Éclaircir votre sourire en toute sécurité.",
+        "metaDescription": "Blanchiment dentaire au cabinet à Alger : séance encadrée, résultat progressif, sensibilité limitée. Déroulé et tarif indicatif.",
+        "intro": "Un blanchiment encadré par un dentiste éclaircit la teinte naturelle de vos dents en respectant l’émail et les gencives. Le résultat varie d’une personne à l’autre : nous vous indiquons ce qui est réaliste dès la consultation.",
+        "imageAlt": "Modèle dentaire présentant une arcade de dents blanches",
+        "forWho": [
+          "Dents jaunies avec le temps, le café ou le thé",
+          "Avant un événement : mariage, photos, rentrée",
+          "Dents et gencives en bonne santé",
+          "Non recommandé pendant la grossesse ou l’allaitement"
+        ],
+        "steps": [
+          {
+            "title": "Contrôle et détartrage",
+            "text": "Nous vérifions l’absence de caries et de sensibilité, puis nettoyons les dents pour un résultat homogène."
+          },
+          {
+            "title": "Séance au cabinet",
+            "text": "Gencives protégées, gel appliqué en plusieurs passages : la séance dure environ une heure."
+          },
+          {
+            "title": "Entretien à la maison",
+            "text": "Des gouttières sur mesure et un gel d’entretien prolongent le résultat. Une légère sensibilité passagère est possible."
+          }
+        ],
+        "visits": "1 à 2 rendez-vous",
+        "duration": "1 séance d’environ 1 heure",
+        "priceUnit": "selon la technique",
+        "faq": [
+          {
+            "q": "Le blanchiment abîme-t-il les dents ?",
+            "a": "Réalisé et dosé par un dentiste, il n’abîme pas l’émail. Une sensibilité au froid peut apparaître quelques jours, puis disparaît."
+          },
+          {
+            "q": "Combien de temps dure le résultat ?",
+            "a": "En général un à trois ans, selon votre consommation de café, de thé et de tabac. Une retouche à domicile permet de l’entretenir."
+          },
+          {
+            "q": "Mes couronnes vont-elles blanchir aussi ?",
+            "a": "Non, le blanchiment n’agit que sur les dents naturelles. Nous en tenons compte pour harmoniser la teinte de votre sourire."
+          }
+        ]
+      },
+      "soins-conservateurs": {
+        "name": "Soins conservateurs",
+        "short": "Soigner les caries et sauver vos dents abîmées.",
+        "metaDescription": "Soins des caries et dévitalisation à Alger : soigner tôt pour garder ses dents. Déroulé, nombre de séances et tarifs indicatifs.",
+        "intro": "Soigner une carie tôt, c’est un soin court et une dent conservée. Lorsque le nerf est touché, une dévitalisation permet le plus souvent de sauver la dent au lieu de l’extraire.",
+        "imageAlt": "Dentiste et assistante réalisant un soin sur un patient",
+        "forWho": [
+          "Sensibilité au chaud, au froid ou au sucré",
+          "Douleur en mâchant ou dent qui « lance »",
+          "Ancien plombage abîmé ou tombé",
+          "Contrôle annuel et détartrage"
+        ],
+        "steps": [
+          {
+            "title": "Diagnostic",
+            "text": "Examen et radiographie numérique pour localiser la carie et évaluer l’atteinte du nerf."
+          },
+          {
+            "title": "Soin de la carie",
+            "text": "Sous anesthésie locale, la partie abîmée est retirée puis remplacée par un composite de la couleur de la dent."
+          },
+          {
+            "title": "Dévitalisation si nécessaire",
+            "text": "Le nerf infecté est retiré et les canaux sont nettoyés puis obturés, en une ou deux séances."
+          },
+          {
+            "title": "Protection de la dent",
+            "text": "Une dent dévitalisée fragilisée est souvent protégée par une couronne pour éviter qu’elle ne se fracture."
+          }
+        ],
+        "visits": "1 rendez-vous par carie, 1 à 2 pour une dévitalisation",
+        "duration": "30 min à 1 h 30 par séance",
+        "priceUnit": "par dent, selon le soin",
+        "faq": [
+          {
+            "q": "Une dévitalisation est-elle douloureuse ?",
+            "a": "Elle se fait sous anesthésie locale et soulage le plus souvent la douleur liée à l’infection. Une sensibilité à la mastication peut persister quelques jours."
+          },
+          {
+            "q": "Pourquoi ne pas simplement arracher la dent ?",
+            "a": "Garder sa dent naturelle est presque toujours préférable : une extraction entraîne souvent un déplacement des dents voisines et un remplacement plus coûteux."
+          },
+          {
+            "q": "Les plombages sont-ils blancs ?",
+            "a": "Oui, nous utilisons des composites de la teinte de vos dents. Nous ne posons pas d’amalgames au mercure."
+          }
+        ]
+      },
+      "dentisterie-pediatrique": {
+        "name": "Dentisterie pédiatrique",
+        "short": "Des soins adaptés aux enfants, sans stress.",
+        "metaDescription": "Dentiste pour enfants à Hydra, Alger : premier rendez-vous en douceur, prévention, soins des dents de lait. Déroulé et tarifs indicatifs.",
+        "intro": "Un premier rendez-vous réussi, c’est un enfant qui n’aura pas peur du dentiste. Nous prenons le temps de montrer, d’expliquer et de jouer avant de soigner.",
+        "imageAlt": "Brosses à dents en bambou dans un verre, sur un fond clair",
+        "forWho": [
+          "Premier rendez-vous dès 3 ans",
+          "Caries sur les dents de lait",
+          "Prévention : vernis fluoré et scellement des sillons",
+          "Enfants anxieux ou ayant eu une mauvaise expérience"
+        ],
+        "steps": [
+          {
+            "title": "Visite de découverte",
+            "text": "L’enfant découvre le fauteuil, les instruments et l’équipe. Souvent, aucun soin n’est fait lors de ce premier rendez-vous."
+          },
+          {
+            "title": "Prévention",
+            "text": "Conseils de brossage pour l’enfant et les parents, vernis fluoré et scellement des sillons des molaires si besoin."
+          },
+          {
+            "title": "Soins adaptés",
+            "text": "Des séances courtes, des mots simples et l’accord de l’enfant à chaque étape."
+          }
+        ],
+        "visits": "Un contrôle tous les 6 mois",
+        "duration": "20 à 40 minutes par séance",
+        "priceUnit": "par séance",
+        "faq": [
+          {
+            "q": "À quel âge faire le premier rendez-vous ?",
+            "a": "Dès 3 ans, ou plus tôt si vous remarquez une tache ou une douleur. Plus la première visite est précoce, plus elle est facile."
+          },
+          {
+            "q": "Faut-il soigner les dents de lait ?",
+            "a": "Oui : une carie non soignée peut faire mal, s’infecter et abîmer la dent définitive qui pousse en dessous."
+          },
+          {
+            "q": "Puis-je rester avec mon enfant ?",
+            "a": "Bien sûr, un parent peut rester à côté de l’enfant pendant toute la séance."
+          }
+        ]
+      }
+    }
+  },
+  "team": {
+    "title": "Notre équipe",
+    "intro": "Trois praticiens aux spécialités complémentaires, une assistante dentaire et une secrétaire qui répond à vos messages. Les cas complexes sont étudiés à plusieurs.",
+    "languages": "Langues parlées",
+    "languageNames": {
+      "fr": "Français",
+      "ar": "Arabe",
+      "en": "Anglais",
+      "kab": "Tamazight"
+    },
+    "photoNote": "Photos de banque d’images : praticiens fictifs.",
+    "doctors": {
+      "benali": {
+        "role": "Chirurgien-dentiste, fondatrice du cabinet",
+        "bio": "Diplômée de la Faculté de médecine dentaire d’Alger, le Dr Benali exerce depuis plus de quinze ans. Elle a fondé le cabinet avec une idée simple : prendre le temps d’expliquer, et soigner chaque patient comme un membre de sa famille. Elle assure les soins conservateurs, les facettes et le suivi des familles.",
+        "imageAlt": "Portrait du Dr Amina Benali, souriante, en blouse blanche"
+      },
+      "haddad": {
+        "role": "Orthodontiste",
+        "bio": "Spécialiste en orthodontie, le Dr Haddad prend en charge enfants, adolescents et adultes, avec des appareils fixes ou des aligneurs transparents. Elle accorde une grande place à la prévention et au suivi à distance pour les patients qui vivent à l’étranger.",
+        "imageAlt": "Portrait du Dr Sarah Haddad en tenue médicale turquoise, bras croisés"
+      },
+      "mansouri": {
+        "role": "Implantologue",
+        "bio": "Formé à la chirurgie implantaire et à la régénération osseuse, le Dr Mansouri réalise les poses d’implants et les réhabilitations complexes. Il planifie chaque intervention à partir d’un scanner 3D et organise les étapes en fonction des dates de séjour des patients de la diaspora.",
+        "imageAlt": "Portrait du Dr Karim Mansouri, en blouse blanche avec stéthoscope"
+      }
+    }
+  },
+  "diaspora": {
+    "hero": {
+      "eyebrow": "Patients vivant à l’étranger",
+      "title": "Vous vivez à l’étranger ? Préparez vos soins avant votre arrivée.",
+      "text": "Chaque été, de nombreux patients de France, de Belgique, du Canada ou d’ailleurs profitent de leur séjour en Algérie pour se faire soigner. Nous vous aidons à tout organiser à distance, pour que votre temps sur place soit utilisé au mieux."
+    },
+    "steps": {
+      "title": "Comment ça marche",
+      "items": [
+        {
+          "title": "Envoyez vos photos ou radios",
+          "text": "Par WhatsApp : une radio panoramique récente, des photos de votre sourire et quelques mots sur votre besoin."
+        },
+        {
+          "title": "Recevez un plan et un devis",
+          "text": "Sous 48 h ouvrées, un praticien vous propose un plan de traitement provisoire et une estimation du coût."
+        },
+        {
+          "title": "Réservez selon vos dates",
+          "text": "Nous bloquons les créneaux qui correspondent à votre séjour, en tenant compte des délais de cicatrisation."
+        },
+        {
+          "title": "Soignez-vous pendant votre séjour",
+          "text": "Le plan est confirmé après l’examen au cabinet, puis les soins sont réalisés aux dates prévues."
+        }
+      ]
+    },
+    "plan": {
+      "title": "Organiser les soins selon votre séjour",
+      "intro": "Certains soins se font en quelques jours, d’autres demandent plusieurs mois. Voici ce qu’il faut savoir pour planifier honnêtement.",
+      "oneStay": {
+        "title": "Réalisable en un séjour",
+        "items": [
+          {
+            "name": "Blanchiment",
+            "detail": "1 à 2 séances"
+          },
+          {
+            "name": "Soins de caries",
+            "detail": "1 séance par dent"
+          },
+          {
+            "name": "Facettes",
+            "detail": "2 séances à 7–10 jours d’intervalle"
+          },
+          {
+            "name": "Détartrage et bilan",
+            "detail": "1 séance"
+          }
+        ]
+      },
+      "severalStays": {
+        "title": "Plusieurs séjours ou plusieurs mois",
+        "items": [
+          {
+            "name": "Implants",
+            "detail": "Pose, puis 3 à 6 mois de cicatrisation avant la couronne : deux séjours"
+          },
+          {
+            "name": "Orthodontie / aligneurs",
+            "detail": "6 à 24 mois, avec un suivi en partie à distance"
+          },
+          {
+            "name": "Dévitalisation + couronne",
+            "detail": "Souvent 2 à 3 séances sur deux semaines"
+          }
+        ]
+      },
+      "note": "Chaque situation est différente : le plan définitif est toujours confirmé après l’examen clinique au cabinet."
+    },
+    "practical": {
+      "title": "Infos pratiques",
+      "items": [
+        {
+          "title": "Langues",
+          "text": "Nous parlons français, arabe, anglais et tamazight. Les devis peuvent être rédigés en français."
+        },
+        {
+          "title": "Paiement",
+          "text": "Espèces en dinars, carte CIB / Edahabia ou virement. Un acompte peut être demandé pour réserver les soins longs."
+        },
+        {
+          "title": "Venir au cabinet",
+          "text": "À Hydra, à environ 25 minutes de l’aéroport d’Alger. Parking public à proximité et nombreuses lignes de taxi."
+        },
+        {
+          "title": "Documents à apporter",
+          "text": "Vos radios récentes, la liste de vos médicaments, vos anciens comptes rendus dentaires et une pièce d’identité."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Vos questions de patient à l’étranger",
+      "items": [
+        {
+          "q": "Combien de temps avant mon voyage dois-je vous contacter ?",
+          "a": "Idéalement 4 à 6 semaines avant, surtout en juillet et août, très demandés. Pour un soin simple, quelques jours peuvent suffire selon les disponibilités."
+        },
+        {
+          "q": "Le devis envoyé à distance est-il définitif ?",
+          "a": "Non, c’est une estimation fondée sur vos documents. Il est confirmé ou ajusté après l’examen au cabinet, avant le début de tout soin."
+        },
+        {
+          "q": "Et si j’ai un problème après mon retour ?",
+          "a": "Écrivez-nous sur WhatsApp : nous vous conseillons à distance et, si besoin, nous vous orientons vers un confrère près de chez vous."
+        },
+        {
+          "q": "Puis-je payer en euros ?",
+          "a": "Les soins sont facturés en dinars algériens. Nous vous remettons une facture détaillée pour vos démarches personnelles."
+        },
+        {
+          "q": "Fournissez-vous des documents pour ma mutuelle ?",
+          "a": "Nous remettons une facture détaillée et un compte rendu des soins en français. Le remboursement éventuel dépend de votre organisme, renseignez-vous avant le départ."
+        }
+      ]
+    },
+    "form": {
+      "title": "Demander un plan de traitement",
+      "text": "Indiquez vos dates de séjour : nous vous répondons sur WhatsApp pour recevoir vos documents."
+    }
+  },
+  "beforeAfter": {
+    "title": "Avant / après",
+    "intro": "Quelques exemples de ce que peuvent apporter le blanchiment, les facettes ou l’orthodontie. Chaque bouche est différente : nous vous montrons ce qui est réaliste pour vous en consultation.",
+    "before": "Avant",
+    "after": "Après",
+    "sliderLabel": "Comparer avant et après : {title}",
+    "note": "Simulations illustratives réalisées à partir de photos libres de droits. Il ne s’agit pas de patients réels du cabinet.",
+    "items": {
+      "whitening": {
+        "title": "Blanchiment",
+        "text": "Teinte éclaircie en une séance au cabinet, suivie d’un entretien à domicile.",
+        "alt": "Femme souriante, illustration d’un blanchiment"
+      },
+      "veneers": {
+        "title": "Facettes",
+        "text": "Forme et teinte harmonisées sur les dents du sourire.",
+        "alt": "Femme souriante en extérieur, illustration de facettes"
+      },
+      "aligners": {
+        "title": "Aligneurs invisibles",
+        "text": "Dents réalignées avec des gouttières transparentes.",
+        "alt": "Homme souriant, illustration d’un traitement par aligneurs"
+      }
+    }
+  },
+  "prices": {
+    "title": "Tarifs indicatifs",
+    "intro": "Pour vous aider à préparer votre budget, voici nos fourchettes de prix. Votre devis personnalisé et écrit vous est remis après la consultation, avant tout traitement.",
+    "treatment": "Soin",
+    "price": "Tarif indicatif",
+    "consultation": "Consultation et examen complet",
+    "consultationUnit": "radiographies éventuelles en plus",
+    "paymentTitle": "Paiement",
+    "paymentText": "Espèces, carte CIB / Edahabia et virement. Pour les traitements longs, le paiement est échelonné selon l’avancement des soins."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "intro": "Vous ne trouvez pas votre réponse ? Écrivez-nous sur WhatsApp, nous répondons pendant les horaires d’ouverture.",
+    "items": [
+      {
+        "q": "Combien coûte une consultation ?",
+        "a": "La première consultation, avec un examen complet et des conseils, coûte 2 000 DA. Si des radiographies sont nécessaires, leur prix vous est indiqué avant. Pour tout traitement, vous recevez un devis écrit et détaillé.",
+        "price": true
+      },
+      {
+        "q": "Quels moyens de paiement acceptez-vous ?",
+        "a": "Espèces, carte CIB / Edahabia et virement. Pour les traitements longs, comme les implants ou l’orthodontie, le paiement peut être échelonné selon l’avancement des soins."
+      },
+      {
+        "q": "Est-ce que les soins font mal ?",
+        "a": "Nous faisons tout pour que les soins soient confortables : gel anesthésiant avant la piqûre, anesthésie locale adaptée et pauses dès que vous le demandez. Certaines sensations restent possibles, mais nous vous expliquons chaque étape à l’avance."
+      },
+      {
+        "q": "Que faire en cas d’urgence dentaire ?",
+        "a": "Appelez-nous ou écrivez-nous sur WhatsApp dès que possible. Les urgences (douleur forte, gonflement, dent cassée) sont reçues le jour même selon les disponibilités. En dehors des horaires, en cas de gonflement important ou de fièvre, rendez-vous aux urgences hospitalières."
+      },
+      {
+        "q": "Combien de temps dure un rendez-vous ?",
+        "a": "Comptez 30 à 45 minutes pour une consultation, et de 45 minutes à 1 h 30 pour la plupart des soins. La durée prévue vous est indiquée lors de la prise de rendez-vous."
+      },
+      {
+        "q": "Recevez-vous les enfants ?",
+        "a": "Oui, dès 3 ans. Le premier rendez-vous sert surtout à faire connaissance, pour que votre enfant se sente en confiance."
+      },
+      {
+        "q": "Que dois-je apporter au premier rendez-vous ?",
+        "a": "Vos radiographies récentes si vous en avez, la liste de vos médicaments et, le cas échéant, vos anciens comptes rendus dentaires."
+      },
+      {
+        "q": "Comment annuler ou déplacer un rendez-vous ?",
+        "a": "Prévenez-nous au moins 24 heures à l’avance par WhatsApp ou par téléphone. Le créneau pourra ainsi être proposé à un autre patient."
+      },
+      {
+        "q": "Le cabinet est-il accessible ?",
+        "a": "Le cabinet est situé au rez-de-chaussée, sans marche. Un parking public se trouve à proximité."
+      },
+      {
+        "q": "Soignez-vous les patients qui vivent à l’étranger ?",
+        "a": "Oui, c’est même une grande partie de notre patientèle en été. Consultez notre page dédiée pour préparer vos soins à distance."
+      }
+    ]
+  },
+  "booking": {
+    "title": "Prendre rendez-vous",
+    "intro": "Remplissez ce formulaire en une minute. Il prépare un message que vous envoyez au cabinet sur WhatsApp.",
+    "note": "Le cabinet vous confirmera le rendez-vous sur WhatsApp.",
+    "required": "Les champs marqués d’un * sont obligatoires.",
+    "fields": {
+      "name": "Nom complet",
+      "phone": "Téléphone",
+      "countryCode": "Indicatif",
+      "treatment": "Soin souhaité",
+      "treatmentPlaceholder": "Choisir un soin",
+      "consultation": "Consultation / bilan",
+      "date": "Date souhaitée",
+      "slot": "Créneau",
+      "morning": "Matin · 9 h–13 h",
+      "afternoon": "Après-midi · 13 h–18 h",
+      "abroad": "Je vis à l’étranger",
+      "country": "Pays de résidence",
+      "arrival": "Date d’arrivée en Algérie",
+      "departure": "Date de départ",
+      "message": "Message (facultatif)",
+      "messagePlaceholder": "Votre besoin, vos symptômes ou vos questions."
+    },
+    "errors": {
+      "name": "Indiquez votre nom complet.",
+      "phone": "Indiquez un numéro valide (6 à 14 chiffres).",
+      "treatment": "Choisissez un soin.",
+      "date": "Choisissez une date à partir d’aujourd’hui.",
+      "slot": "Choisissez un créneau.",
+      "country": "Indiquez votre pays de résidence.",
+      "arrival": "Indiquez votre date d’arrivée.",
+      "departure": "La date de départ doit être après la date d’arrivée.",
+      "summary": "Merci de corriger {count, plural, one {# champ} other {# champs}} ci-dessous."
+    },
+    "submit": "Vérifier ma demande",
+    "review": {
+      "title": "Vérifiez votre demande",
+      "text": "Voici le message qui sera envoyé au cabinet.",
+      "edit": "Modifier",
+      "sendWhatsapp": "Ouvrir WhatsApp",
+      "send": "Envoyer la demande",
+      "sending": "Envoi en cours…"
+    },
+    "done": {
+      "whatsappTitle": "Il ne reste plus qu’à appuyer sur « Envoyer »",
+      "whatsappText": "Votre message est prêt dans WhatsApp. Si WhatsApp ne s’est pas ouvert, utilisez le bouton ci-dessous.",
+      "reopen": "Rouvrir WhatsApp",
+      "formTitle": "Demande envoyée",
+      "formText": "Merci ! Le cabinet vous recontacte rapidement pour confirmer votre rendez-vous.",
+      "error": "L’envoi a échoué. Réessayez ou appelez-nous directement.",
+      "new": "Nouvelle demande"
+    },
+    "doctolib": {
+      "title": "Réservez en ligne",
+      "text": "Choisissez votre créneau directement dans l’agenda du cabinet.",
+      "cta": "Réserver sur Doctolib"
+    },
+    "aside": {
+      "title": "Comment ça se passe ?",
+      "steps": [
+        "Vous remplissez le formulaire, sans créer de compte.",
+        "WhatsApp s’ouvre avec votre message déjà rédigé.",
+        "Le cabinet vous répond pour confirmer le créneau."
+      ],
+      "privacy": "Aucune donnée n’est enregistrée sur ce site : votre demande part directement sur WhatsApp."
+    },
+    "wa": {
+      "greeting": "Bonjour, je souhaite un rendez-vous.",
+      "name": "Nom : {value}",
+      "phone": "Téléphone : {value}",
+      "treatment": "Soin : {value}",
+      "date": "Date souhaitée : {date} ({slot})",
+      "abroad": "Je vis à l’étranger ({country}), présent(e) du {from} au {to}.",
+      "message": "Message : {value}",
+      "slotMorning": "matin",
+      "slotAfternoon": "après-midi"
+    }
+  },
+  "contact": {
+    "title": "Contact et accès",
+    "intro": "Une question, une urgence ou un rendez-vous ? Le plus rapide est de nous écrire sur WhatsApp pendant les horaires d’ouverture.",
+    "writeWhatsapp": "Écrire sur WhatsApp",
+    "emergency": "En cas d’urgence pendant les horaires d’ouverture, appelez directement le cabinet."
+  },
+  "footer": {
+    "tagline": "Des soins dentaires modernes, expliqués et en douceur, au cœur de Hydra.",
+    "links": "Liens utiles",
+    "follow": "Suivez-nous",
+    "demoNotice": "Site de démonstration — clinique fictive. Conçu par",
+    "rights": "Tous droits réservés."
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "sections": [
+      {
+        "h": "Site de démonstration",
+        "p": "Ce site présente un cabinet dentaire fictif. Il a été conçu par Wafik, développeur web, pour illustrer un site de clinique. Aucune prestation médicale réelle n’est proposée et aucun rendez-vous réel ne peut être pris."
+      },
+      {
+        "h": "Éditeur",
+        "p": "Wafik, développeur web indépendant. Contact : via le site wafik.vercel.app."
+      },
+      {
+        "h": "Hébergement",
+        "p": "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis."
+      },
+      {
+        "h": "Crédits photos",
+        "p": "Photographies libres de droits issues d’Unsplash. Les personnes représentées ne sont pas des patients ni des praticiens réels."
+      },
+      {
+        "h": "Informations médicales",
+        "p": "Les contenus de ce site sont fournis à titre d’information générale et ne remplacent pas une consultation avec un professionnel de santé."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "sections": [
+      {
+        "h": "Aucune donnée stockée",
+        "p": "Le formulaire de rendez-vous ne stocke aucune donnée sur nos serveurs. Il prépare un message que vous envoyez vous-même au cabinet sur WhatsApp. Ce que vous envoyez via WhatsApp est soumis à la politique de confidentialité de WhatsApp."
+      },
+      {
+        "h": "Pas de cookies de suivi",
+        "p": "Ce site n’utilise aucun cookie publicitaire ni outil de suivi tiers. Si une mesure d’audience est ajoutée, elle utilisera un outil sans cookie et respectueux de la vie privée."
+      },
+      {
+        "h": "Carte interactive",
+        "p": "La carte Google Maps n’est chargée qu’après un clic sur « Afficher la carte ». Avant ce clic, aucune donnée n’est transmise à Google."
+      },
+      {
+        "h": "Données de santé",
+        "p": "N’envoyez des informations de santé (radios, photos) que par le canal que vous choisissez, en connaissance de cause. Le cabinet ne les utilise que pour préparer votre prise en charge."
+      },
+      {
+        "h": "Vos droits",
+        "p": "Pour toute question sur vos données, écrivez à l’adresse e-mail indiquée sur la page Contact."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "text": "Le lien est peut-être incorrect, ou la page a été déplacée.",
+    "back": "Retour à l’accueil"
+  }
+}
